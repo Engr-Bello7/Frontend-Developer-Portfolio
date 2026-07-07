@@ -1,0 +1,165 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: #111;
+    line-height: 1.5;
+}
+.page,body {
+    border: 1px solid #000;
+}
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 32px;
+    border-bottom: 1px solid #000;
+}
+
+.brand{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.logo-box img {
+    width: 40px;
+    height: 40px;
+    border-radius:50%;
+}
+.brand-name {
+    font-weight: bold;
+}
+.main-nav ul {
+    display: flex;
+    list-style: none;
+    gap: 8px;
+}
+.main-nav a {
+     color: #000;
+     text-decoration: none;
+}
+.main-nav li:not(:last-child)::after{
+    content: "/";
+    margin-left: 8px;
+    color: #000;
+    
+}
+
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+    border-bottom: 1px solid #000;
+}
+.hero h1 {
+    font-family: 'Comic sans MS','Sage MS','Sage print', Cursive;
+    font-size: 2rem;
+    font-weight: normal;
+    margin-bottom: 12px;
+}
+.hero-subtitle {
+    color: #555;
+    font-style: italic;
+}
+.columns {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+.columns {
+    border-right: 1px solid #000;
+    padding: 24px;
+}
+.columns:last-child {
+    border-right: none;
+}
+.columns h2 {
+    font-family: 'Comic sans MS','Sague print',Cursive;
+    font-size: 1.3rem;
+    margin-bottom: 16px;
+    font-weight: normal;
+}
+.columns h3 {
+    font-size: 1rem;
+    margin: 16px 0 4px;
+}
+.box-list {
+    list-style: none;
+}
+.box-list li {
+    border: 1px solid #000;
+    padding: 10px 12px;
+    margin-bottom: -1px;
+}
+.entry {
+    margin-bottom: 20px;
+}
+.entry p {
+    margin-bottom: 6px;
+}
+.entry a {
+    color: #1a4fd6;
+    text-decoration: underline; 
+    font-size: 0.95rem;
+}
+.course-list {
+    list-style: none;
+    margin-top: 4px;
+    margin-bottom: 12px;
+}
+.reviews {
+    padding: 24px 32px;
+    border-top: 1px solid #000;
+}
+.reviews {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+.reviews h2 {
+    font-family: 'comic sans MS','Segoe print',Cursive;
+    font-weight: normal;
+    margin-bottom: 16px;
+}
+.review-card {
+    border: 1px solid #000;
+    border-radius: 6px;
+    padding: 16px;
+    font-style: normal;
+}
+.review-card p {
+    margin-bottom: 12px;
+}
+.review-card cite {
+    font-style: normal;
+    font-weight: bold;
+    display: block;
+}
+.review-card .role {
+    color: #999;
+    font-size: 0.9rem;
+}
+.site-footer {
+    text-align: center;
+    padding: 24px;
+    border-top: 1px solid #000; 
+    color: #333;
+}
+@media (max-width: 700px) {
+    .columns,.reviews {
+        grid-template-columns: 1fr
+    }
+    .columns {
+        border-right: none;
+        border-bottom: 1px solid #000;
+    }
+    .columns:last-child {
+        border-bottom: none;
+    }
+    .site-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+}
